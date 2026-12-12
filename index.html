@@ -24,6 +24,7 @@
         <a class="brand" href="/"><img src="/images/mark.svg" alt="" width="40" height="40">AppuAlerts</a>
         <nav aria-label="Main">
           <a class="hide-sm" href="#how">How it works</a>
+          <a class="hide-sm" href="#questions">Questions</a>
           <a href="/privacy">Privacy</a>
         </nav>
       </div>
@@ -35,27 +36,44 @@
           <h1>Your parents get reminders. <span>You get alerts.</span></h1>
           <p class="lede">AppuAlerts sends medicine reminders to your parents on WhatsApp, an app they already use. If they miss a dose, you'll know.</p>
           <p class="store-note"><b>Coming soon</b> to the App Store and Google Play</p>
+          <p class="launch-mail"><a href="mailto:hello@appualerts.com?subject=Tell%20me%20when%20AppuAlerts%20launches">Email us</a> and we'll write back once, the day it's out.</p>
         </div>
 
-        <div class="scene" aria-label="Example: a reminder and an alert">
-          <div class="panel">
-            <div class="panel-label">On Amma's WhatsApp</div>
-            <div class="bubble">
-              Good morning, Amma. It's 8:00 am, time for your medicines:<br>
-              Metformin 500 mg, 1 tablet<br>
-              Amlodipine 5 mg, 1 tablet
-              <span class="meta">8:00 am</span>
+        <figure class="scene">
+          <div class="phone">
+            <div class="chat-head">
+              <img src="/images/icon.svg" alt="" width="36" height="36">
+              <div><b>AppuAlerts</b><small>Medicine reminders</small></div>
             </div>
-            <div class="replies" aria-hidden="true"><span>Taken</span><span>I have a problem</span></div>
-          </div>
-          <div class="panel">
-            <div class="panel-label">On your phone</div>
-            <div class="alert">
-              <img src="/images/icon.svg" alt="">
-              <div><strong>Amma missed her 8:00 am dose (Metformin 500 mg)</strong><small>No reply to the reminder or the follow-up · 9:00 am</small></div>
+            <div class="chat">
+              <div class="msg">
+                <b class="msg-title">💊 8:00 am medicines</b>
+                <p>Good morning, Kamala. Please take:</p>
+                <p class="med"><b>1 tablet</b> · Metformin 500 mg<small>After food</small></p>
+                <p class="med"><b>1 tablet</b> · Amlodipine 5 mg</p>
+                <p class="msg-foot">Set up by Ravi · Reply STOP to stop</p>
+                <span class="time">8:00 am</span>
+              </div>
+              <div class="msg-buttons" aria-hidden="true"><span>✅ Taken</span><span>⚠️ I have a problem</span></div>
+
+              <div class="msg">
+                <p>Still to take: 8:00 am medicines (Metformin, Amlodipine). Kamala, have you taken them yet?</p>
+                <span class="time">8:30 am</span>
+              </div>
+              <div class="msg-buttons" aria-hidden="true"><span>✅ Taken</span><span>⚠️ I have a problem</span></div>
             </div>
           </div>
-        </div>
+
+          <div class="push">
+            <img src="/images/icon.svg" alt="" width="38" height="38">
+            <div>
+              <span class="push-app">AppuAlerts on Ravi's phone <time>9:00 am</time></span>
+              <strong>Amma missed her 8:00 am medicines</strong>
+              No reply to the reminder or the follow-up.
+            </div>
+          </div>
+          <figcaption>Example. Ravi chose when the follow-up and the alert go out.</figcaption>
+        </figure>
       </div>
     </main>
   </div>
@@ -73,7 +91,7 @@
       <div class="outcomes">
         <div class="outcome"><span class="tag taken">Taken</span><p>They tap Taken and it shows in the app. No news is good news: you aren't disturbed.</p></div>
         <div class="outcome"><span class="tag problem">I have a problem</span><p>If something is wrong, they tap I have a problem and you're told straight away.</p></div>
-        <div class="outcome"><span class="tag missed">Missed</span><p>No reply? They get one gentle follow-up. Still nothing, and you get an alert so you can call them.</p></div>
+        <div class="outcome"><span class="tag missed">Missed</span><p>No reply? They get one gentle follow-up. Still nothing, and you get an alert so you can call them. You choose how long each wait is.</p></div>
       </div>
     </div>
   </section>
@@ -87,9 +105,56 @@
         <li>We never sell or share your data<span>Phone numbers, medicines and history are used only to run AppuAlerts.</span></li>
         <li>Messages are only about medicines<span>Your parent never gets marketing or promotions from us.</span></li>
         <li>Notifications only when it matters<span>Missed doses and problems, never "rate us" or sales nudges.</span></li>
-        <li>Up front about money<span>A 14-day free trial that says exactly when it ends and what it costs.</span></li>
+        <li>Up front about money<span>A 14-day free trial that says exactly when it ends and what it costs. You pay through the App Store or Google Play, so we never see your card.</span></li>
         <li>Easy to leave<span>Delete your account from inside the app. Your parent can reply STOP at any time.</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="band" id="questions">
+    <div class="wrap faq-grid">
+      <div>
+        <h2>Questions</h2>
+        <p class="intro">Something we haven't answered? Write to <a href="mailto:hello@appualerts.com">hello@appualerts.com</a>. A person reads every email.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does my parent need to install anything?</summary>
+          <p>No. They need WhatsApp, and that's all. You use the AppuAlerts app; they only get messages.</p>
+        </details>
+        <details>
+          <summary>My parent isn't comfortable with phones. Will this work?</summary>
+          <p>Every reminder has two buttons, Taken and I have a problem, so one tap is enough. If they'd rather type, a reply like "ok" or "done" counts as taken.</p>
+        </details>
+        <details>
+          <summary>What happens if they don't reply?</summary>
+          <p>They get one gentle follow-up. If there's still no reply, you get an alert. For each person you choose how long to wait before the follow-up and before the alert.</p>
+        </details>
+        <details>
+          <summary>What if a reminder doesn't reach them?</summary>
+          <p>If WhatsApp tells us a reminder couldn't be delivered, because their number isn't on WhatsApp, they blocked the chat or replied STOP, you get an alert. You won't be left thinking all is well.</p>
+        </details>
+        <details>
+          <summary>Which languages are the reminders in?</summary>
+          <p>English and Hindi at launch, with more Indian languages to follow. Each person gets reminders in their own language.</p>
+        </details>
+        <details>
+          <summary>Can I set it up for both parents, or for myself?</summary>
+          <p>Yes. Add each person with their own medicines, times and language. To get reminders yourself, choose Myself during setup.</p>
+        </details>
+        <details>
+          <summary>We live in different countries. Does that matter?</summary>
+          <p>No. Reminders follow your parent's local time, wherever you are.</p>
+        </details>
+        <details>
+          <summary>Why isn't it free?</summary>
+          <p>WhatsApp charges us for every message we send, so a free version would have to make money some other way, usually ads or your data. We'd rather charge a fair price. There's a 14-day free trial; the app shows the price and the end date before it starts and reminds you 2 days before it ends. We'll publish prices here at launch.</p>
+        </details>
+        <details>
+          <summary>Where is our information kept?</summary>
+          <p>On servers in Mumbai, India, and handled under India's Digital Personal Data Protection Act. Reminders go through Meta's WhatsApp Business Platform. We never sell or share your data. Our <a href="/privacy">privacy policy</a> lists every service we use.</p>
+        </details>
+      </div>
     </div>
   </section>
 

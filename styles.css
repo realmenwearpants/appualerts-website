@@ -84,36 +84,60 @@ p { margin: 0 0 1em; }
 }
 .store-note b { color: var(--hero-heading); font-weight: 600; margin-right: 6px; white-space: nowrap; }
 
-/* The two phones' worth of messages */
-.scene { display: grid; gap: 18px; }
-.panel {
-  background: var(--hero-card);
-  border: 1px solid var(--hero-card-border);
-  border-radius: 24px;
-  padding: 18px;
+.launch-mail { font-size: 16px; color: var(--hero-subtle); margin: 14px 0 0 4px; }
+.launch-mail a { color: var(--hero-text); font-weight: 600; }
+
+/* Example: Kamala's WhatsApp chat, and the alert on Ravi's phone. Separation comes from colour
+   and a ring in the hero colour, not drop shadows. */
+.scene { margin: 0; display: grid; justify-items: center; }
+.phone {
+  width: 100%; max-width: 360px;
+  border: 9px solid #2B1610; border-radius: 40px; overflow: hidden;
+  background: #EFE6DC;
 }
-.panel-label { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--hero-subtle); margin-bottom: 10px; font-weight: 600; }
-.bubble {
-  background: #FFF8F4; color: var(--text);
-  border-radius: 18px 18px 18px 6px;
-  padding: 14px 16px; font-size: 16px; line-height: 1.45;
+.chat-head { display: flex; align-items: center; gap: 10px; padding: 14px 16px 12px; background: #FBF7F3; color: var(--text); border-bottom: 1px solid #E4D6CB; }
+.chat-head img { border-radius: 50%; flex: none; }
+.chat-head b { display: block; font-size: 16px; font-weight: 600; line-height: 1.2; }
+.chat-head small { font-size: 13px; color: var(--text-2); }
+.chat {
+  padding: 14px 12px 84px;
+  background-color: #EFE6DC;
+  background-image: radial-gradient(rgba(107, 56, 45, 0.07) 1px, transparent 1.4px);
+  background-size: 14px 14px;
 }
-.bubble .meta { display: block; font-size: 13px; color: var(--text-2); margin-top: 6px; text-align: right; }
-.replies { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
-.replies span {
-  text-align: center; padding: 10px; border-radius: 14px; font-size: 15px; font-weight: 600;
-  background: rgba(255, 248, 244, 0.92); color: var(--primary);
+.msg {
+  position: relative; max-width: 92%;
+  background: #FFFFFF; color: #1F1A17;
+  border-radius: 4px 14px 14px 14px;
+  padding: 8px 10px 6px; font-size: 14.5px; line-height: 1.4;
 }
-.alert {
+.msg p { margin: 0 0 4px; }
+.msg-title { display: block; margin-bottom: 4px; font-weight: 700; }
+.med small { display: block; color: #6E6560; font-size: 13px; margin-left: 2px; }
+.msg-foot { font-size: 12px; color: #8A817B; margin-top: 6px !important; padding-right: 48px; }
+.msg .time { position: absolute; right: 9px; bottom: 5px; font-size: 11px; color: #8A817B; }
+.msg-buttons { max-width: 92%; display: grid; gap: 3px; margin: 3px 0 14px; }
+.msg-buttons span {
+  background: #FFFFFF; border-radius: 10px; padding: 7px; text-align: center;
+  font-size: 14px; font-weight: 600; color: #0C7C8F;
+}
+.push {
+  position: relative; z-index: 1;
+  width: calc(100% - 24px); max-width: 380px; margin-top: -70px;
   display: flex; gap: 12px; align-items: flex-start;
-  background: #FFF8F4; color: var(--text); border-radius: 18px; padding: 14px 16px; font-size: 16px;
+  background: #FFF8F4; color: var(--text);
+  border-radius: 22px; padding: 14px 16px; font-size: 15px; line-height: 1.4;
+  outline: 6px solid var(--hero);
 }
-.alert img { width: 36px; height: 36px; border-radius: 9px; flex: none; }
-.alert strong { display: block; font-weight: 600; }
-.alert small { color: var(--text-2); font-size: 14px; }
+.push img { border-radius: 9px; flex: none; }
+.push-app { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-2); font-weight: 600; margin-bottom: 2px; }
+.push-app time { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.push strong { display: block; font-weight: 600; font-size: 16px; }
+.scene figcaption { margin-top: 18px; font-size: 14px; color: var(--hero-subtle); text-align: center; }
 
 /* Body sections */
 section.band { padding: 88px 0; }
+#questions + .band { padding-top: 0; }
 .band h2 { font-size: clamp(30px, 4vw, 42px); color: var(--heading); letter-spacing: -0.015em; }
 .intro { font-size: 20px; color: var(--text-2); max-width: 40ch; }
 
@@ -153,6 +177,22 @@ section.band { padding: 88px 0; }
 }
 .promise-list span { color: var(--hero-subtle); display: block; font-size: 16px; }
 
+.faq-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start; }
+.faq { display: grid; gap: 10px; }
+.faq details { background: var(--card); border: 1px solid var(--card-border); border-radius: 20px; }
+.faq summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding: 18px 56px 18px 22px; font-weight: 600; font-size: 18px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: '+'; position: absolute; right: 18px; top: 50%; transform: translateY(-50%);
+  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--soft-fill); color: var(--soft-text); font-size: 20px; line-height: 1;
+}
+.faq details[open] summary::after { content: '\2212'; }
+.faq details p { margin: 0; padding: 0 22px 20px; color: var(--text-2); font-size: 17px; }
+
 .note { background: var(--soft-fill); color: var(--soft-text); border-radius: 18px; padding: 16px 20px; font-size: 16px; margin-top: 32px; }
 
 /* Long-form pages (privacy, terms, delete) */
@@ -180,7 +220,8 @@ section.band { padding: 88px 0; }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-  .steps, .outcomes { grid-template-columns: 1fr; }
+  .steps, .outcomes, .faq-grid { grid-template-columns: 1fr; }
+  .faq-grid { gap: 24px; }
   .promise-list { grid-template-columns: 1fr; }
   .site-header nav { gap: 16px; }
   section.band { padding: 64px 0; }
