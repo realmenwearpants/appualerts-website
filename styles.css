@@ -177,21 +177,19 @@ section.band { padding: 88px 0; }
 }
 .promise-list span { color: var(--hero-subtle); display: block; font-size: 16px; }
 
-.faq-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start; }
-.faq { display: grid; gap: 10px; }
-.faq details { background: var(--card); border: 1px solid var(--card-border); border-radius: 20px; }
-.faq summary {
-  list-style: none; cursor: pointer; position: relative;
-  padding: 18px 56px 18px 22px; font-weight: 600; font-size: 18px;
-}
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after {
-  content: '+'; position: absolute; right: 18px; top: 50%; transform: translateY(-50%);
-  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--soft-fill); color: var(--soft-text); font-size: 20px; line-height: 1;
-}
-.faq details[open] summary::after { content: '\2212'; }
-.faq details p { margin: 0; padding: 0 22px 20px; color: var(--text-2); font-size: 17px; }
+/* Questions, grouped by what the visitor is worried about, in the app's status colours */
+.faq-groups { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+.faq-group { border-radius: 26px; padding: 28px 26px; }
+.faq-group.calm { background: var(--taken-bg); }
+.faq-group.alarm { background: var(--missed-bg); }
+.faq-group.plain { background: var(--soft-fill); }
+.faq-group h3 { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 20px; }
+.calm h3 { color: var(--taken); }
+.alarm h3 { color: var(--missed); }
+.plain h3 { color: var(--soft-text); }
+.faq-group h4 { font-size: 18px; line-height: 1.3; margin: 0 0 6px; }
+.faq-group p { font-size: 16px; color: var(--text-2); margin: 0 0 22px; }
+.faq-group p:last-child { margin-bottom: 0; }
 
 .note { background: var(--soft-fill); color: var(--soft-text); border-radius: 18px; padding: 16px 20px; font-size: 16px; margin-top: 32px; }
 
@@ -220,8 +218,7 @@ section.band { padding: 88px 0; }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-  .steps, .outcomes, .faq-grid { grid-template-columns: 1fr; }
-  .faq-grid { gap: 24px; }
+  .steps, .outcomes, .faq-groups { grid-template-columns: 1fr; }
   .promise-list { grid-template-columns: 1fr; }
   .site-header nav { gap: 16px; }
   section.band { padding: 64px 0; }
